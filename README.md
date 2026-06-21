@@ -1,5 +1,9 @@
 # Kayan Yazı — ESP32 WiFi Scrolling LED Matrix
 
+<p align="center">
+  <img src="images/IMG_0647.jpg" alt="Kayan Yazı — assembled scrolling LED matrix display" width="640">
+</p>
+
 A WiFi-controlled scrolling text display built on an **ESP32-C3** and **MAX7219** dot‑matrix panels. Configure everything from a phone or browser — no re‑flashing needed. Show your own messages, a live clock and date, headlines from any RSS feed, real‑time values from **Home Assistant / MQTT**, and even a little **PacMan** animation. Rows play in a playlist, and each row can be scheduled to appear only at certain times of day.
 
 > The whole thing is a single Arduino sketch (`kayan_yazi.ino`) plus a self‑contained web interface served by the device.
@@ -193,6 +197,10 @@ After connecting, open **`http://kayan-yazi.local`** (or the device IP) and log 
 - **Username:** `admin`
 - **Password:** `12345678` (default — change it under *Security*)
 
+<p align="center">
+  <img src="images/webui.png" alt="Kayan Yazı web control panel" width="420">
+</p>
+
 The control panel lets you:
 
 - **Build the playlist** — add rows, pick a type per row, set the scroll **Loops** (or **Headlines** for RSS), reorder with ▲/▼, toggle **On**, and delete.
@@ -299,6 +307,12 @@ mDNS names must be unique on a network. If you run more than one unit, give each
 
 ---
 
+## 📸 Gallery
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="images/IMG_0648.jpg" width="240"> | <img src="images/IMG_0649.jpg" width="240"> | <img src="images/IMG_0650.jpg" width="240"> |
+
 ## 🗂️ Repository structure
 
 ```
@@ -311,8 +325,12 @@ kayan_yazi/
 │   ├── LED Matrix Double Screen Front.stl
 │   ├── LED Matrix Double Screen Back.stl
 │   └── LED Matrix ESP Cover.stl
-└── docs/
-    └── images/          ← screenshots / photos (optional)
+└── images/              ← photos & screenshots
+    ├── IMG_0647.jpg
+    ├── IMG_0648.jpg
+    ├── IMG_0649.jpg
+    ├── IMG_0650.jpg
+    └── webui.png
 ```
 
 ---
@@ -341,4 +359,4 @@ kayan_yazi/
 
 ## 📄 License
 
-Add your preferred license here (e.g. **MIT**). Create a `LICENSE` file in the repository root.
+Released under the **MIT License** — free to use, modify and distribute, including the firmware, documentation and the 3D models. See [`LICENSE`](LICENSE). Attribution is appreciated but not required.
